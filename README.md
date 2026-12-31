@@ -40,7 +40,7 @@ Zero-dependency Unreal Engine 5 C++ & Slate runtime debugging and inspection sui
 
 | Unreal Engine | Platform | Size | Download |
 | :--- | :--- | :--- | :--- |
-| UE 5.8 | Win64 | 763 KB | [QuickWatch-UE5.8-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.8-Win64.zip) |
-| UE 5.7 | Win64 | 773 KB | [QuickWatch-UE5.7-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.7-Win64.zip) |
-| UE 5.6 | Win64 | 796 KB | [QuickWatch-UE5.6-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.6-Win64.zip) |
-| UE 5.5 | Win64 | 801 KB | [QuickWatch-UE5.5-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.5-Win64.zip) |
+| UE 5.8 | Win64 | 30.09 MB | [QuickWatch-UE5.8-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.8-Win64.zip) |
+| UE 5.7 | Win64 | 29.01 MB | [QuickWatch-UE5.7-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.7-Win64.zip) |
+| UE 5.6 | Win64 | 29.03 MB | [QuickWatch-UE5.6-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.6-Win64.zip) |
+| UE 5.5 | Win64 | 29.05 MB | [QuickWatch-UE5.5-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.5-Win64.zip) |
