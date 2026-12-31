@@ -1,4 +1,8 @@
-﻿# QuickWatch
+﻿<p align="center">
+  <img src="./Resources/Icon128.png" alt="QuickWatch Logo" width="128" />
+</p>
+
+# QuickWatch
 
 Zero-dependency Unreal Engine 5 C++ & Slate runtime debugging and inspection suite — live variable inspection, 3D Aim Picker, Corner Watch HUD, opt-in function profiling, and multi-PIE replication diffing.
 
@@ -40,5 +44,3 @@ Zero-dependency Unreal Engine 5 C++ & Slate runtime debugging and inspection sui
 | UE 5.7 | Win64 | 29.01 MB | [QuickWatch-UE5.7-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.7-Win64.zip) |
 | UE 5.6 | Win64 | 29.03 MB | [QuickWatch-UE5.6-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.6-Win64.zip) |
 | UE 5.5 | Win64 | 29.05 MB | [QuickWatch-UE5.5-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.5-Win64.zip) |
-
-*(See [GitHub Releases](https://github.com/VrutikPansuriya/QuickWatch/releases) for all versions.)*
