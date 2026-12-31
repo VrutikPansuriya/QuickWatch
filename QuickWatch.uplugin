@@ -1,0 +1,30 @@
+{
+    "FileVersion":  3,
+    "Version":  2,
+    "VersionName":  "2.0.0",
+    "FriendlyName":  "QuickWatch",
+    "Description":  "Unified Unreal Engine runtime debugging, variable watching, function monitoring, state timeline, multiplayer inspection, and session reporting suite.",
+    "Category":  "Developer Tools",
+    "CreatedBy":  "Vrutik Pansuriya",
+    "CreatedByURL":  "",
+    "DocsURL":  "",
+    "MarketplaceURL":  "",
+    "SupportURL":  "",
+    "CanContainContent":  true,
+    "IsBetaVersion":  false,
+    "IsExperimentalVersion":  false,
+    "Installed":  false,
+    "Modules":  [
+                    {
+                        "Name":  "QuickWatch",
+                        "Type":  "Runtime",
+                        "LoadingPhase":  "Default"
+                    },
+                    {
+                        "Name":  "QuickWatchTests",
+                        "Type":  "Editor",
+                        "LoadingPhase":  "Default"
+                    }
+                ],
+    "EngineVersion":  "5.8.0"
+}

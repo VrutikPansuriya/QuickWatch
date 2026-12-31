@@ -1,4 +1,4 @@
-# QuickWatch
+﻿# QuickWatch
 
 Zero-dependency Unreal Engine 5 C++ & Slate runtime debugging and inspection suite — live variable inspection, 3D Aim Picker, Corner Watch HUD, opt-in function profiling, and multi-PIE replication diffing.
 
@@ -20,31 +20,25 @@ Zero-dependency Unreal Engine 5 C++ & Slate runtime debugging and inspection sui
 ## Installation
 
 ### Blueprint-Only or C++ Projects (Prebuilt Win64 — Plug & Play)
-1. Download the prebuilt Win64 ZIP matching your Unreal Engine version from the **Downloads** section below.
+1. Download the prebuilt Win64 ZIP matching your Unreal Engine version from **Prebuilt Win64 Releases** below.
 2. Extract the `QuickWatch` folder into `YourProject/Plugins/QuickWatch/`.
 3. Launch your project and enable **QuickWatch** under **Edit → Plugins → Developer Tools**.
 
-### C++ Projects (Source-Only Package)
-1. Download the source-only ZIP for your Unreal Engine version below and extract it into `YourProject/Plugins/QuickWatch/`.
+### C++ Projects (Clone UE 5.8 Source Directly)
+1. Clone this repository directly into `YourProject/Plugins/QuickWatch/`:
+   ```bash
+   git clone https://github.com/VrutikPansuriya/QuickWatch.git Plugins/QuickWatch
+   ```
 2. Enable `QuickWatch` in your `.uproject` file (or via **Edit → Plugins → Developer Tools**).
 3. Regenerate Visual Studio / Rider project files and build the **Development Editor** target.
 
-## Downloads (All Versions)
+## Prebuilt Win64 Releases (Ready for `Plugins/` — Blueprint & C++)
 
-### Prebuilt Win64 Releases (Ready for `Plugins/` — Blueprint & C++)
-
-| Unreal Engine | Platform | Size | File |
+| Unreal Engine | Platform | Size | Download |
 | :--- | :--- | :--- | :--- |
-| UE 5.8 | Win64 | 30.09 MB | [QuickWatch-UE5.8-Win64.zip](./Releases/QuickWatch-UE5.8-Win64.zip) |
-| UE 5.7 | Win64 | 29.01 MB | [QuickWatch-UE5.7-Win64.zip](./Releases/QuickWatch-UE5.7-Win64.zip) |
-| UE 5.6 | Win64 | 29.03 MB | [QuickWatch-UE5.6-Win64.zip](./Releases/QuickWatch-UE5.6-Win64.zip) |
-| UE 5.5 | Win64 | 29.05 MB | [QuickWatch-UE5.5-Win64.zip](./Releases/QuickWatch-UE5.5-Win64.zip) |
+| UE 5.8 | Win64 | 30.09 MB | [QuickWatch-UE5.8-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.8-Win64.zip) |
+| UE 5.7 | Win64 | 29.01 MB | [QuickWatch-UE5.7-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.7-Win64.zip) |
+| UE 5.6 | Win64 | 29.03 MB | [QuickWatch-UE5.6-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.6-Win64.zip) |
+| UE 5.5 | Win64 | 29.05 MB | [QuickWatch-UE5.5-Win64.zip](https://github.com/VrutikPansuriya/QuickWatch/releases/latest/download/QuickWatch-UE5.5-Win64.zip) |
 
-### Source-Only Packages (C++ Projects)
-
-| Unreal Engine | Package Type | File |
-| :--- | :--- | :--- |
-| UE 5.8 | Source-only | [QuickWatch_Fab_UE5.8.zip](./QuickWatch_Fab_UE5.8.zip) |
-| UE 5.7 | Source-only | [QuickWatch_Fab_UE5.7.zip](./QuickWatch_Fab_UE5.7.zip) |
-| UE 5.6 | Source-only | [QuickWatch_Fab_UE5.6.zip](./QuickWatch_Fab_UE5.6.zip) |
-| UE 5.5 | Source-only | [QuickWatch_Fab_UE5.5.zip](./QuickWatch_Fab_UE5.5.zip) |
+*(See [GitHub Releases](https://github.com/VrutikPansuriya/QuickWatch/releases) for all versions.)*
